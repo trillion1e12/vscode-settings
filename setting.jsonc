@@ -4,7 +4,6 @@
   "workbench.preferredLightColorTheme": "Light+",
   "workbench.preferredDarkColorTheme": "Dark+",
   "workbench.experimental.modernUI": false,
-  "terminal.integrated.initialHint": false,
   "git.autofetch": true,
   "git.confirmSync": false,
   "files.autoSave": "afterDelay",
@@ -18,8 +17,10 @@
   },
   "editor.minimap.enabled": false,
   "chat.disableAIFeatures": true,
+  "terminal.integrated.initialHint": false,
   "terminal.integrated.cursorStyle": "line",
   "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.defaultLocation": "editor",
 
   // json/jsonc/yaml
   "[json]": {
