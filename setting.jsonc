@@ -4,6 +4,7 @@
   "workbench.preferredLightColorTheme": "Light+",
   "workbench.preferredDarkColorTheme": "Dark+",
   "workbench.experimental.modernUI": false,
+  "workbench.editor.showTabs": "none",
   "git.autofetch": true,
   "git.confirmSync": false,
   "files.autoSave": "afterDelay",
@@ -109,6 +110,7 @@
   "latex-workshop.formatting.latex": "latexindent",
   "[latex]": {
     "editor.defaultFormatter": "James-Yu.latex-workshop",
+    "editor.wordWrap": "on",
   },
 
   // markdown
