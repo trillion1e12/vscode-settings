@@ -20,7 +20,6 @@
   "terminal.integrated.initialHint": false,
   "terminal.integrated.cursorStyle": "line",
   "terminal.integrated.cursorBlinking": true,
-  "terminal.integrated.defaultLocation": "editor",
 
   // json/jsonc/yaml
   "[json]": {
