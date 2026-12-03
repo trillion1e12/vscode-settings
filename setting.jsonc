@@ -5,6 +5,8 @@
   "workbench.preferredDarkColorTheme": "Dark+",
   "workbench.experimental.modernUI": false,
   "workbench.editor.showTabs": "none",
+  "workbench.tree.enableStickyScroll": false,
+  "workbench.tree.renderIndentGuides": "always",
   "git.autofetch": true,
   "git.confirmSync": false,
   "files.autoSave": "afterDelay",
@@ -17,10 +19,13 @@
     "source.organizeImports": "explicit",
   },
   "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": false,
   "chat.disableAIFeatures": true,
   "terminal.integrated.initialHint": false,
   "terminal.integrated.cursorStyle": "line",
   "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "terminal.integrated.tabs.enabled": false,
 
   // json/jsonc/yaml
   "[json]": {
