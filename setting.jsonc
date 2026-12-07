@@ -113,6 +113,7 @@
 
   // latex
   "latex-workshop.formatting.latex": "latexindent",
+  "latex-workshop.latex.auxDir": "build",
   "[latex]": {
     "editor.defaultFormatter": "James-Yu.latex-workshop",
     "editor.wordWrap": "on",
